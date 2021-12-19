@@ -1,1 +1,1 @@
-WebScraper with the idea to provide tools to scrape a lot of websites with the same base
+<center>WebScraper with the idea to provide tools to scrape a lot of websites with the same base - [jofaval](https://jofaval.com)</center>
