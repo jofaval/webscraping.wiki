@@ -1,9 +1,11 @@
-All the log of changes on the project/repository, it will be updated first on the CHANGELOG.md at the root of the repository
+# CHANGELOG #
+All the log of changes on the project/repository
 
 ## 2021-12-19
 ### Added
 - Created first wiki page
 - Create CHANGELOG wiki page
+- Add LICENSE.md
 
 ### Modified
 - Greatly improve README.md
@@ -59,7 +61,7 @@ All the log of changes on the project/repository, it will be updated first on th
 - Cleaned and reestructured a little bit the code
 
 ## 2021-11-01
-## Added
+### Added
 - FIELDS system implementation for a dict of fields to scrape
 
 ### Modified
