@@ -10,6 +10,11 @@ It started as such, but continued with the idea of having a complex system made 
 Always check the `domain.com/robots.txt` to check if the website allows and acknowledges the use of scrapers on their page.
 
 ## Usage
+### Disclaimer
+Websites that use, or are like React (Vue, Angular, etc.) and/or with any sort of lazy loading **won't** work properly, or at all.
+
+As with websites that use JS for something further than some really basic user interacion.
+
 ### Requirements
 - Python >= v3.6 Installed.
 - Decent Internet connection.
@@ -48,6 +53,8 @@ The important parts to modify on this scraper, at the moment of writting the REA
 - `RETRY` will it attempt to redownload a failed download? It will by default.
 - `DOWNLOAD_ATTEMPTS` how many times do you want to retry? 3 by default.
 - `get_category_products` if your page does allow for pagination without JS, it should be implemented here.
+
+*To see it fully implemented, fully realized, take a look at [`websites/thewhiskyexchange/configuration.py`](./websites/thewhiskyexchange/configuration.py)*
 
 ### How to deploy?
 You'll need the use of cron (UNIX based OS, not tested on Windows OS).
