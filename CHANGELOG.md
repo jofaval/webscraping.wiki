@@ -1,3 +1,4 @@
+# CHANGELOG #
 All the log of changes on the project/repository
 
 ## 2022-01-03
